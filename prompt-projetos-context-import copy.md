@@ -1,4 +1,4 @@
-# Prompts para code review
+# Prompts para importação de contexto
 
 Prompt para importação do contexto criado em um diretório e que se deseja utilizar no diretório local
 
