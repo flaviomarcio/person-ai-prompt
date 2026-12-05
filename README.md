@@ -18,6 +18,7 @@
     - [Cobertura de testes](prompt-projetos-testes.md)
     - [Documentação](prompt-projetos-documentar.md)
     - [Importação de contexto](prompt-projetos-context-import.md)
+    - [Gerar documentação para agentes](prompt-projetos-context-a.i.configurar-repositorio.md)
 
 ## Configurando Memory, MCP, etc...
   - [Documentação](configuracoes.md)
